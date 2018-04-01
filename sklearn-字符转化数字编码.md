@@ -22,7 +22,7 @@ array([2, 2, 1])
 ['tokyo', 'tokyo', 'paris'] 
 ```
 
-1. 新建一个OneHotEncoder
+1. 新建一个LabelEncoder
 1. fit
 1. transform 字符转化为数字
 1. inverse_transform 反编码，数字转化为字符
