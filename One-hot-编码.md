@@ -1,7 +1,3 @@
-两种方式：  
-1、sklearn  
-2、keras
-
 ## 1、sklearn
 ```python
 import numpy as np
@@ -31,3 +27,15 @@ print(encoded)
  [1. 0. 0.]
  [0. 0. 1.]]
 ```
+## 3 、pandas
+```python
+c = np.array([1, 1, 0, 2])
+c = pd.get_dummies(c)
+print(np.array(c))
+
+[[0 1 0]
+ [0 1 0]
+ [1 0 0]
+ [0 0 1]]
+```
+注意，这个是int型，前面两个都是float型
