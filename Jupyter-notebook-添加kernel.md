@@ -22,3 +22,13 @@
 输入 pip install ipykernel
 
 然后输入 python -m ipykernel install --user
+
+可以添加命令 --name kernelname 为kernel指定名字
+
+查看jupyter notebook kernel
+
+使用命令jupyter kernelspec list可以查看当前的kernel
+
+删除notebook kernel
+
+使用命令jupyter kernelspec remove kernelname
