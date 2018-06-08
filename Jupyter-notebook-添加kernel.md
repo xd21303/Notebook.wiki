@@ -14,3 +14,11 @@
  "language": "python"
 }
 ```
+
+如果现在想将virtualenv安装的虚拟环境添加至jupyter中
+
+使用 activate 命令激活虚拟环境
+
+输入 pip install ipykernel
+
+然后输入 python -m ipykernel install --user
