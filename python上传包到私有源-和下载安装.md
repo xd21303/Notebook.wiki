@@ -1,3 +1,4 @@
+# 上传
 新增~/.pypirc文件。
 
 ```
@@ -50,4 +51,17 @@ python setup.py sdist upload -r internal
 
 ```bash
 python setup.py sdist
+```
+
+# 下载安装包
+```bash
+pip install k2tf -i http://60.60.60.70:3141 --trusted-host 60.60.60.70
+```
+
+## pip 下加入多个源
+修改~/.pip/pip.conf文件
+```
+[global]
+index-url = https://pypi.tuna.tsinghua.edu.cn/simple
+extra-index-url= http://60.60.60.70:3141/simple
 ```
