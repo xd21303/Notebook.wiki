@@ -50,7 +50,7 @@ python setup.py sdist upload -r internal
 上传之前可以做一个检查
 
 ```bash
-python setup.py sdist
+python setup.py sdist check
 ```
 
 # 下载安装包
