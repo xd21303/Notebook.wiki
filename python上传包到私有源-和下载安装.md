@@ -20,6 +20,8 @@ from setuptools import setup,find_packages
 setup(
     name="k2tf",
     packages=find_packages(),
+    package_data = {
+            'health_model':['data/column_max_value.csv','model/*.h5']},
     version='1.0.0',
     description="keras model to tensorflow",
     author="Amir H. Abdi",
@@ -40,11 +42,16 @@ setup(
     ]
 )
 ```
+新增setup.cfg
+```
+[bdist_wheel]
+  universal=1
+```
 
 上传包到私有源
 
 ```bash
-python setup.py sdist upload -r internal
+python setup.py bdist_wheel upload -r internal
 ```
 
 上传之前可以做一个检查
