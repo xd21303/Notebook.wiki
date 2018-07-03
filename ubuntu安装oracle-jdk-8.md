@@ -11,3 +11,7 @@ java版本切换
 ```
 sudo update-java-alternatives -s java-8-oracle
 ```
+将java8设为默认
+```
+sudo apt install oracle-java8-set-default
+```
