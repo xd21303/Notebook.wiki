@@ -7,3 +7,7 @@ sudo apt-get install oracle-java8-installer
 ```
 sudo -E add-apt-repository ppa:webupd8team/java
 ```
+java版本切换
+```
+sudo update-java-alternatives -s java-8-oracle
+```
