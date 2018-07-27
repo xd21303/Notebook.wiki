@@ -24,3 +24,7 @@ IdentityFile ~/.ssh/id_rsa
 ```
 ssh -T git@gitlab.dfc.com
 ```
+上传代码时需要表明身份。
+```
+git config --global user.email dfc@ml.com
+```
