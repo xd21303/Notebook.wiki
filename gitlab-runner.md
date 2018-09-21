@@ -20,3 +20,4 @@ check_interval = 0
     extra_hosts = ["gitlab.dfc.com:80.80.80.229"]
   [runners.cache]
 ```
+**clone_url = "http://80.80.80.229:8091/" 非常重要。**
