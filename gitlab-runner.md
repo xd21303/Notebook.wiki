@@ -1,3 +1,5 @@
+gitlab-runner register 注册的过程生成以下的配置文件。
+
 /etc/gitlab-runner/config.toml 文件的一些配置参考
 ```
 concurrent = 1
@@ -21,3 +23,7 @@ check_interval = 0
   [runners.cache]
 ```
 **clone_url = "http://80.80.80.229:8091/" 非常重要。**
+启动runner
+```bash
+gitlab-runner run
+```
