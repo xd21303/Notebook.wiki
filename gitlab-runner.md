@@ -23,6 +23,7 @@ check_interval = 0
   [runners.cache]
 ```
 **clone_url = "http://80.80.80.229:8091/" 非常重要。**
+
 启动runner
 ```bash
 gitlab-runner run
