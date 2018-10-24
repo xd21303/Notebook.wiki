@@ -11,4 +11,4 @@ extra-index-url用于添加私有源，并将其设为信任源。
 ```bash
 pip install xxx -i https://pypi.python.org/simple
 ```
-从指定的源安装。(https://pypi.python.org/simple)[https://pypi.python.org/simple]为官方源。
+从指定的源安装。 [https://pypi.python.org/simple](https://pypi.python.org/simple)为官方源。
