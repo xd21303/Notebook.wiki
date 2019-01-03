@@ -1,0 +1,1 @@
+psql database_name < *.dump
