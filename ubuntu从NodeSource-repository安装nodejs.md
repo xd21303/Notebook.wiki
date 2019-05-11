@@ -1,3 +1,7 @@
+https://mirrors.tuna.tsinghua.edu.cn/help/nodesource/
+
+https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/#install-node-js-from-the-nodesource-repository
+
 Nodesource 为 debian, ubuntu, fedora, RHEL 等发行版提供预编译的 nodejs 和 npm 等软件包。
 
 ```bash
