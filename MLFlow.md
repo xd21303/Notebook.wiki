@@ -1,8 +1,33 @@
 设置MLFLOW_TRACKING_URI环境变量
 
 # 一、训练
+
+## docker
+使用docker训练，project文件中如下设置。
+```
+docker_env:
+  image:  mlflow-docker-example
+```
+
+首先根据dockerfile生成image
+```
+docker build -t mlflow-docker-example -f Dockerfile .
+```
+
+然后运行docker容器进行训练（在project目录下运行），注意生成的模型文件有可能是root创建的，导致serve服务时的权限问题。
 ```bash
 mlflow run . -P alpha=0.5 --experiment-name dfc
+```
+
+## 虚拟环境
+project文件中设置：
+```
+conda_env: conda.yaml
+```
+
+mlflow会创建虚拟环境，进行训练
+```
+mlflow run sklearn_elasticnet_wine -P alpha=0.5
 ```
 
 # 二、服务
