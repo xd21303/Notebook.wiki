@@ -44,6 +44,18 @@ mlflow models build-docker -m runs:/4af5372533894f76903bc045d8d3adb4/model -n mo
 docker run -p 5001:8080 "model-serve"
 ```
 
+为了加快build docker 的速度，修改mlflow源代码。
+
+在/opt/anaconda3/envs/mlflow/lib/python3.7/site-packages/mlflow/models/docker_utils.py
+
+_get_mlflow_install_step 函数中合适的位置添加
+
+```
+	    "RUN mkdir ~/.pip && touch ~/.pip/pip.conf"
+            "RUN echo '[global]' >> ~/.pip/pip.conf"
+            "RUN echo 'index-url = https://pypi.tuna.tsinghua.edu.cn/simple' >> ~/.pip/pip.conf"
+```
+
 ## 虚拟环境服务
 
 注意训练时用docker的，生成模型文件的root权限问题。
