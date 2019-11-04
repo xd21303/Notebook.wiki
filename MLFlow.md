@@ -51,9 +51,9 @@ docker run -p 5001:8080 "model-serve"
 _get_mlflow_install_step 函数中合适的位置添加
 
 ```
-	    "RUN mkdir ~/.pip && touch ~/.pip/pip.conf"
-            "RUN echo '[global]' >> ~/.pip/pip.conf"
-            "RUN echo 'index-url = https://pypi.tuna.tsinghua.edu.cn/simple' >> ~/.pip/pip.conf"
+	    "RUN mkdir ~/.pip && touch ~/.pip/pip.conf\n"
+            "RUN echo '[global]' >> ~/.pip/pip.conf\n"
+            "RUN echo 'index-url = https://pypi.tuna.tsinghua.edu.cn/simple' >> ~/.pip/pip.conf\n"
 ```
 
 ## 虚拟环境服务
