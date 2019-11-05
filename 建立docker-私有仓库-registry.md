@@ -23,8 +23,8 @@ systemctl restart docker
 
 先构建image，打标签，tag，然后上传私有仓库。
 ```
-docker tag mlflow-kubeflow localhost:5100/mlflow-kubeflow
-docker push localhost:5100/mlflow-kubeflow
+docker tag mlflow-kubeflow_test localhost:5100/mlflow-kubeflow_test
+docker push localhost:5100/mlflow-kubeflow_test
 ```
 
 ```
