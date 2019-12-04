@@ -1,4 +1,6 @@
 ```python
+import zipfile
+
 def zip_folder(zipfilename, dirname):      # zipfilename是压缩包名字，dirname是要打包的目录
     pre_len = len(os.path.dirname(dirname))
     if os.path.isfile(dirname):
