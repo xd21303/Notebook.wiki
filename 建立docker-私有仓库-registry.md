@@ -16,6 +16,10 @@ sudo vim /etc/docker/daemon.json
   "log-opts": {"max-size":"500m", "max-file":"3"}
 }
 ```
+修改完后 Flush changes:
+```
+sudo systemctl daemon-reload
+```
 重启docker daemon
 ```
 systemctl restart docker
