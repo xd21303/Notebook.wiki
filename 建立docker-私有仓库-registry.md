@@ -22,7 +22,7 @@ sudo systemctl daemon-reload
 ```
 重启docker daemon
 ```
-systemctl restart docker
+sudo systemctl restart docker
 ```
 
 先构建image，打标签，tag，然后上传私有仓库。
