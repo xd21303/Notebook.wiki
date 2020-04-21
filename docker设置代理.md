@@ -1,5 +1,4 @@
-https://docs.docker.com/config/daemon/systemd/
-***
+[https://docs.docker.com/config/daemon/systemd/](https://docs.docker.com/config/daemon/systemd/)
 
 
 创建一个文件夹
@@ -23,4 +22,8 @@ sudo systemctl daemon-reload
 重启docker
 ```
 sudo systemctl restart docker
+```
+检查设置是否正确
+```
+systemctl show --property=Environment docker
 ```
