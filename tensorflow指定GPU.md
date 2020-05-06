@@ -5,10 +5,17 @@ export CUDA_VISIBLE_DEVICES=0
 0是第一个显卡，1是第二块显卡，以此类推。
 
 或者在代码前加入
-```
+```python
 import os
 os.environ["CUDA_VISIBLE_DEVICES"] = "0"
 ```
+
+不使用GPU，使用CPU
+```python
+import os
+os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
+```
+
 # tensorflow
 ## 为显存分配使用比例 
 在建立tf.Session加入设置数据（显存使用比例为1/3），但有时你虽然设置了使用上限，在程序需要更高显存时还是会越过该限制
