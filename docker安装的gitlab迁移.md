@@ -1,3 +1,4 @@
+## 步骤
 1、将gitlab挂载的数据卷目录打包。
 ```yaml
 --gitlab
@@ -48,10 +49,16 @@ services:
 docker-compose up -d
 ```
 
-启动后进入gitlab容器
+6、启动后进入gitlab容器
 ```bash
 docker exec -it gitlab /bin/bash
 ```
+7、重新配置
+```bash
+gitlab-ctl reconfigure
+```
+## prometheus没启动的处理
+
 输入命令查看运行状态
 ```bash
 gitlab-ctl status
