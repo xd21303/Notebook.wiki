@@ -35,3 +35,18 @@ docker push localhost:5100/mlflow-kubeflow_test
 docker tag model-serve localhost:5100/model-serve
 docker push localhost:5100/model-serve
 ```
+
+## 查询registry中的镜像
+```
+curl -XGET http://localhost:5100/v2/_catalog
+```
+
+## 查询某个镜像的标签列表
+```
+curl -XGET http://6localhost:5100/v2/model-serve/tags/list
+```
+
+## 查询具体镜像的digest
+```
+curl  -I -s -XGET --header "Accept: application/vnd.docker.distribution.manifest.v2+json" http://localhost:5100/v2/model-serve/manifests/latest  | awk '/Docker-Content-Digest/{print $NF}'
+```
