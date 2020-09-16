@@ -15,3 +15,9 @@ export https_proxy=socks5://127.0.0.1:1080
 
 export ALL_PROXY=socks5://127.0.0.1:1080
 ```
+
+## 代理排除设置
+
+```
+export no_proxy="localhost, 127.0.0.1, ::1, 60.60.60.*"
+```
