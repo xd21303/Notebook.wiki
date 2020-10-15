@@ -32,3 +32,7 @@ network:
           metric: 80
   version: 2
 ```
+修改完成后使设置生效，重启后仍然生效。
+```bash
+sudo netplan apply config.yaml
+```
