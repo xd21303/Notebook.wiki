@@ -7,3 +7,10 @@ systemctl start docker
 ```
 systemctl enable docker
 ```
+
+
+若无法启动，检查是否有手动dockerd的进程。
+杀死dockerd重启。
+```
+rm -rf /var/run/docker.sock
+```
