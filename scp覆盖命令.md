@@ -10,3 +10,5 @@ scp -r /home/hadoop/hadoop-2.7.7/    root@node1:/home/hadoop/
 ```
 
 也即是说，文件夹名称相同的情况下，scp不会覆盖。将文件夹拷贝至上一目录就会覆盖。
+
+参考[https://my.oschina.net/u/2842177/blog/3079806](https://my.oschina.net/u/2842177/blog/3079806)
