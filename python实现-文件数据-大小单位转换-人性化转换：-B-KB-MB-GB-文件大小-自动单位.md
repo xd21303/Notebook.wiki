@@ -1,23 +1,22 @@
 ```python
-def StrOfSize(size):
+def humanized_size(size):
     '''
-    auth: wangshengke@kedacom.com ；科达柯大侠
-    递归实现，精确为最大单位值 + 小数点后三位
+    人性化转化字节大小显示的单位
     '''
-    def strofsize(integer, remainder, level):
+    def str_of_size(integer, remainder, level):
         if integer >= 1024:
             remainder = integer % 1024
             integer //= 1024
             level += 1
-            return strofsize(integer, remainder, level)
+            return str_of_size(integer, remainder, level)
         else:
             return integer, remainder, level
 
     units = ['B', 'KB', 'MB', 'GB', 'TB', 'PB']
-    integer, remainder, level = strofsize(size, 0, 0)
+    integer, remainder, level = str_of_size(size, 0, 0)
     if level+1 > len(units):
         level = -1
-    return ( '{}.{:>03d} {}'.format(integer, remainder, units[level]) )
+    return ('{}.{:>03d} {}'.format(integer, remainder, units[level]))
 ```
 
 ```python
