@@ -65,6 +65,8 @@ ipython 7.22.0
 修复方法：
 ```python
 %config IPCompleter.use_jedi = False
+
+%config Completer.use_jedi = False
 ```
 
 参考
