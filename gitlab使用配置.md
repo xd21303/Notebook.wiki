@@ -1,4 +1,8 @@
-看是否有已生成的key
+先到git官网下载最新git版本并安装。
+
+windows上可以使用git gui来查看和生成 ssh key。
+
+linux上看是否有已生成的key
 ```bash
 cat ~/.ssh/id_rsa.pub
 ```
