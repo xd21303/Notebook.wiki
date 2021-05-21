@@ -69,5 +69,19 @@ ipython 7.22.0
 %config Completer.use_jedi = False
 ```
 
+## 一劳永逸做法
+
+生成ipython的配置文件
+
+```
+ipython profile create
+```
+
+找到并修改以下配置并保存
+```
+c.IPCompleter.use_jedi = False
+c.Completer.use_jedi = False
+```
+
 参考
 [https://github.com/mne-tools/mne-python/issues/7315](https://github.com/mne-tools/mne-python/issues/7315)
