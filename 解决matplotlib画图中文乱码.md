@@ -8,3 +8,8 @@ font.family:  sans-serif
 font.sans-serif: Microsoft YaHei, DejaVu Sans, Bitstream Vera Sans, Computer Modern Sans Serif, Lucida Grande, Verdana, Geneva, Lucid, Arial, Helvetica, Avant Garde, sans-serif
 ```
 font.sans-serif 列表里的字体为电脑上已安装的字体。
+
+查看已安装的中文字体
+```
+fc-list :lang=zh
+```
