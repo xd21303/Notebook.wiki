@@ -60,3 +60,8 @@ case $1 in
 esac
 exit 0
 ```
+
+**最后注意 python qa.sh 一定要添加运行权限。**
+```
+chmod u+x qa.sh
+```
