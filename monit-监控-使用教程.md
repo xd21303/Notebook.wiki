@@ -36,7 +36,7 @@ check process qa with pidfile /var/run/qa.pid
 ```
 这里需要python在/var/run/qa.pid创建一个pid文件。通过监控这个文件的方式来监控python进程。
 
-编写python qa.sh的启动脚本。
+编写qa.sh的启动脚本。
 ```
 #!/bin/bash
 
@@ -61,7 +61,7 @@ esac
 exit 0
 ```
 
-**最后注意 python qa.sh 一定要添加运行权限。**
+**最后注意 qa.sh 一定要添加运行权限。**
 ```
 chmod u+x qa.sh
 ```
