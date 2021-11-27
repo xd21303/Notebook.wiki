@@ -1,0 +1,1 @@
+原因在于换行符，CRLF, LF，linux系统是LF，windows系统是CRLF。
