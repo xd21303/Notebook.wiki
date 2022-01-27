@@ -5,3 +5,5 @@ processnum = 8
 processpool = multiprocessing.Pool(processnum)
 processpool.apply_async(rtml.calculate, (dbinfo, app.ModelType.health))
 ```
+
+python多线程比较适用于IO密集型的程序。对于的确需要并行运行的程序，可以考虑多进程。
