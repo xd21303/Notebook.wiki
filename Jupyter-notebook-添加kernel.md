@@ -11,7 +11,7 @@ pip install ipykernel
 
 然后输入 
 ```bash
-python -m ipykernel install --user
+python -m ipykernel install --user --name kernelname
 ```
 
 可以添加命令 --name kernelname 为kernel指定名字
