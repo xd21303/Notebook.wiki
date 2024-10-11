@@ -7,3 +7,13 @@
 ```
 
 将其删除，这样网页就能正常显示了。
+
+# 官网直接保存的文章
+
+找到
+
+```html
+<script>window.__GRAPHQL_URI__ = "https://medium.com/_/graphql"</script>
+```
+
+删除即可。
