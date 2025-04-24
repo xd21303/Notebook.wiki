@@ -21,7 +21,11 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:
 ```text
 ZSH_THEME="random"
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting z conda conda-env)
+```
 
+如果需要将conda信息显示出来
+
+```
 ZSH_THEME_CONDA_PREFIX='conda:%F{green}'
 ZSH_THEME_CONDA_SUFFIX='%f'
 RPROMPT='$(conda_prompt_info)'
