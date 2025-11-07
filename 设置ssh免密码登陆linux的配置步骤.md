@@ -21,3 +21,15 @@ Host 60.60.60.72
   user root
   IdentityFile ~/.ssh/id_ras
 ```
+
+权限要求
+
+SSH 公钥认证要求以下权限设置：
+
+‌/root 目录权限‌：必须是 755 或 700，不能是 777 或其他宽松权限
+
+‌/root/.ssh 目录权限‌：必须是 700 (drwx------)
+
+‌authorized_keys 文件权限‌：必须是 600 (-rw-------)
+
+可通过日志查看登录保存信息  cat /var/log/auth.log
