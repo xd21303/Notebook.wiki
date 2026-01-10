@@ -19,7 +19,7 @@ cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 ```bash
 Host 60.60.60.72
   user root
-  IdentityFile ~/.ssh/id_ras
+  IdentityFile ~/.ssh/id_rsa
 ```
 
 权限要求
