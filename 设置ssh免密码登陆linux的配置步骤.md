@@ -22,6 +22,8 @@ Host 60.60.60.72
   IdentityFile ~/.ssh/id_rsa
 ```
 
+Windows下也可以用~/.ssh/id_rsa的路径写法，也可以用引号括起来"~/.ssh/id_rsa"
+
 权限要求
 
 SSH 公钥认证要求以下权限设置：
@@ -31,5 +33,7 @@ SSH 公钥认证要求以下权限设置：
 ‌/root/.ssh 目录权限‌：必须是 700 (drwx------)
 
 ‌authorized_keys 文件权限‌：必须是 600 (-rw-------)
+
+Windows下，该文件的权限也只能给当前用户，不能有多个用户共享。
 
 可通过日志查看登录保存信息  cat /var/log/auth.log
